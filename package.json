@@ -97,7 +97,7 @@
     "rimraf": "^3.0.2",
     "rollup": "^2.36.1",
     "rollup-plugin-copy": "^3.3.0",
-    "semver": "^7.3.4",
+    "semver": "^7.5.2",
     "simple-git": "^3.2.4",
     "sort-package-json": "^1.54.0",
     "strip-ansi": "^6.0.1",
